@@ -42,7 +42,7 @@ chown -R root:www-data /etc/iet
 chmod -R 770 /etc/iet
 </pre>
 
-Default, the iscsitarget daemon allows every initiator to connect to any target. Delete the "ALL ALL" rule to make your installtion secure:
+Default, the iscsitarget daemon allows every initiator to connect to any target. Delete the "ALL ALL" rule to make your installation secure:
 <pre>
 sed -i '/ALL ALL/d' /etc/iet/initiators.allow
 </pre>
