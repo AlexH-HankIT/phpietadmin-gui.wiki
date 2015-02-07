@@ -15,11 +15,10 @@ apt-get install -y git iscsitarget iscsitarget-dkms apache2 sudo
 
 
 # **Step 2** Clone the git repository
-<pre>
+```
 cd /var/www
 git clone https://github.com/MrCrankHank/phpietadmin.git
-</pre>
-
+```
 # **Step 3** Edit the config.php
 <pre>
 cd /var/www/phpietadmin
@@ -30,11 +29,11 @@ The paths to the binarys are appropriated for Debian 7. The only var you should 
 
 # **Step 4** Permissions
 ## **Step 4.1** sudo
-<pre>
-"cat > /etc/sudoers.d/phpietadmin << "EOF"
+```
+cat > /etc/sudoers.d/phpietadmin << "EOF"
             www-data ALL=NOPASSWD: /usr/sbin/service iscsitarget *, /sbin/vgs, /sbin/pvs, /sbin/lvs, /bin/lsblk -rn, /usr/sbin/ietadm --op *, /sbin/lvcreate, /sbin/lvremove -f *
-        EOF"
-</pre>
+EOF
+```
 
 ## **Step 4.2** Config files
 Since the webserver user edits the files in /etc/iet change the permissions accordingly:
