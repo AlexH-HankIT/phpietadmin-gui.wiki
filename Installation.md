@@ -2,7 +2,7 @@ First: phpietadmin currently only supports lvm volumes as iscsi targets. If you 
 
 _Installation on Debian 7 "Wheezy"_
 
-# **Step 1** Install the necessary packages
+# **Step 1** Install the packages
 apt-get install -y git iscsitarget iscsitarget-dkms apache2 sudo
 
 git: used to clone the phpietadmin repository
