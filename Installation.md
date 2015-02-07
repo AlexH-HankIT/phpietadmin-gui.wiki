@@ -5,11 +5,13 @@ _Phpietadmin currently only supports lvm volumes as iscsi targets. If you want t
 # **Step 1** Install the packages
 apt-get install -y git iscsitarget iscsitarget-dkms apache2 sudo
 
+<pre>
 git: used to clone the phpietadmin repository
 iscsitarget: iet userland binarys
 iscsitarget-dkms: compiles the iet kernel modules
 apache2: webserver to deliver the content
 sudo: Some binarys get executed as root via sudo
+</pre>
 
 # **Step 2** Clone the git repository
 cd /var/www
