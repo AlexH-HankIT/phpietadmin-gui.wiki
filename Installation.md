@@ -1,6 +1,6 @@
-First: phpietadmin currently only supports lvm volumes as iscsi targets. If you want to use images or normal block devices, it probably won't work.
+_Phpietadmin currently only supports lvm volumes as iscsi targets. If you want to use images or normal block devices, it probably won't work._
 
-_Installation on Debian 7 "Wheezy"_
+# Installation on Debian 7 "Wheezy"
 
 # **Step 1** Install the packages
 apt-get install -y git iscsitarget iscsitarget-dkms apache2 sudo
