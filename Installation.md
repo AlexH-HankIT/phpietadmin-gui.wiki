@@ -1,10 +1,10 @@
 _Phpietadmin currently only supports lvm volumes as iscsi targets. If you want to use images or normal block devices, it probably won't work._
 
-## Installation on Debian 7 "Wheezy"
+## Installation on Debian 7 "Wheezy" 64bit
 
 ## **Step 1** Install the packages
 <pre>
-apt-get install -y git build-essential iscsitarget iscsitarget-dkms apache2 sudo libapache2-mod-php5
+apt-get install -y git build-essential iscsitarget iscsitarget-dkms apache2 sudo libapache2-mod-php5 linux-headers-3.2.0-4-amd64
 </pre>
 
 * git: used to clone the phpietadmin repository
