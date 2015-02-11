@@ -49,6 +49,12 @@ sed -i '/ALL ALL/d' /etc/iet/initiators.allow
 
 ## **Step 5** Apache2
 ### **Step 5.1** Virtual host
+Enable the .htaccess
+<pre>
+sed -i 's/None/all/g' /etc/apache2/sites-enabled/000-default
+</pre>
 
-### **Step 5.2** htaccess
-
+### **Step 5.2** Create a user
+<pre>
+htpasswd -c /etc/apache2/.htpasswd phpietadmin
+</pre>
