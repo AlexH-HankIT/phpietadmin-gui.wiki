@@ -72,3 +72,9 @@ sed -i 's/None/all/g' /etc/apache2/sites-enabled/000-default
 <pre>
 htpasswd -c /etc/apache2/.htpasswd phpietadmin
 </pre>
+
+## **Step 7** Restart services
+<pre>
+service iscsitarget restart
+service apache2 restart
+</pre>
