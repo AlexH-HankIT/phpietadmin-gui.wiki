@@ -4,7 +4,7 @@ _Phpietadmin currently only supports lvm volumes as iscsi targets. If you want t
 
 ## **Step 1** Install the packages
 <pre>
-apt-get install -y git iscsitarget iscsitarget-dkms apache2 sudo libapache2-mod-php5
+apt-get install -y git build-essential iscsitarget iscsitarget-dkms apache2 sudo libapache2-mod-php5
 </pre>
 
 * git: used to clone the phpietadmin repository
@@ -12,6 +12,17 @@ apt-get install -y git iscsitarget iscsitarget-dkms apache2 sudo libapache2-mod-
 * iscsitarget-dkms: compiles the iet kernel modules
 * apache2: webserver to deliver the content
 * sudo: Some binarys get executed as root via sudo
+
+If you experience the bug described here:
+https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=685422
+
+You can fix this by, removing the iscsitarget-dkms package and manually cloning the iscsitarget svn repository.
+<pre>
+apt-get install subversion
+svn co https://svn.code.sf.net/p/iscsitarget/code/
+cd code/trunk; make; make install
+</pre>
+
 
 
 ## **Step 2** Clone the git repository
