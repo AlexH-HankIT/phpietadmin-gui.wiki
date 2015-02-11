@@ -24,7 +24,9 @@ cd code/trunk; make; make install
 </pre>
 
 ## **Step 2** Enable the iscsitarget service
+<pre>
 sed -i 's/false/true/g' /etc/default/iscsitarget
+</pre>
 
 ## **Step 3** Clone the git repository
 ```
