@@ -23,6 +23,8 @@ svn co https://svn.code.sf.net/p/iscsitarget/code/
 cd code/trunk; make; make install
 </pre>
 
+**Warning:** You have to build the iscsitarget modules again, if you upgrade your kernel!
+
 ## **Step 2** Enable the iscsitarget service
 <pre>
 sed -i 's/false/true/g' /etc/default/iscsitarget
