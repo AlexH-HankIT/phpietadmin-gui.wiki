@@ -38,7 +38,7 @@ git clone https://github.com/MrCrankHank/phpietadmin.git
 ## **Step 4** Edit the config.php
 <pre>
 cd /var/www/phpietadmin
-vi config.php
+vi config.ini.php
 </pre>
 
 The paths to the binarys are appropriated for Debian 7. The only var you should change is the "$iqn".
