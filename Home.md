@@ -1,3 +1,5 @@
 Welcome to the phpietadmin wiki!
 
-# [Installation](https://github.com/MrCrankHank/phpietadmin/wiki/Installation)
+# [Installation (v01, deprecated)](https://github.com/MrCrankHank/phpietadmin/wiki/Installation)
+
+# Installation instructions for the master branch will follow shortly!
