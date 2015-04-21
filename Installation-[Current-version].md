@@ -4,6 +4,7 @@ _Phpietadmin currently only supports lvm volumes as iscsi targets. If you want t
 
 ## **Step 1** Clone the git repository
 ```
+apt-get -y install git
 cd /usr/share
 git clone https://github.com/MrCrankHank/phpietadmin.git
 ```
