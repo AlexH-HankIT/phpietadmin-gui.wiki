@@ -30,7 +30,7 @@ cd code/trunk; make; make install
 
 ## **Step 2** Execute the bash script
 <pre>
-cd /var/www/phpietadmin/app/install
+cd cd /usr/share/phpietadmin/app/install
 bash install.sh
 </pre>
 
