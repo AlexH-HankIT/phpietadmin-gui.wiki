@@ -4,9 +4,12 @@ _Phpietadmin currently only supports lvm volumes as iscsi targets. If you want t
 
 ## **Step 1** Clone the git repository
 ```
-apt-get -y install git
+apt-get -y install wget
 cd /usr/share
-git clone https://github.com/MrCrankHank/phpietadmin.git
+wget https://github.com/MrCrankHank/phpietadmin/archive/v0.2.tar.gz
+tar -xvf v0.2.tar.gz
+mv phpietadmin-0.2 phpietadmin
+rm v0.2.tar.gz
 ```
 
 The following packages will be installed by the install.sh script:
