@@ -2,7 +2,7 @@ _Phpietadmin currently only supports lvm volumes as iscsi targets. If you want t
 
 ## Installation on Debian 7 "Wheezy" 64bit
 
-## **Step 1** Clone the git repository
+## **Step 1** Download the code
 ```
 apt-get -y install wget
 cd /usr/share
