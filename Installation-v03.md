@@ -42,4 +42,6 @@ Insert a password for the user admin here.
 
 After these steps you can browse to yourserverip/phpietadmin and you should see the phpietadmin login form.
 
+After login, you should change the default iqn under Config/IET to your domain.
+
 If you have problems or questions, please open an issue!
