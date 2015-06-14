@@ -11,3 +11,23 @@ tar -xvf v0.4.tar.gz
 mv phpietadmin-0.4 phpietadmin
 rm v0.4.tar.gz
 ```
+
+## **Step 2** Execute the bash script
+The following packages will be installed by the install.sh script:
+    iscsitarget: iet userland binarys
+    iscsitarget-dkms: compiles the iet kernel modules
+    apache2: webserver to deliver the content
+    sudo: Some binarys get executed as root via sudo
+
+<pre>
+cd /usr/share/phpietadmin/app/install # Please start the script only from this directory!
+bash install.sh
+</pre>
+
+Insert a password for the user admin here. You can change this password later.
+
+After these steps you can browse to yourserverip/phpietadmin and you should see the phpietadmin login form.
+
+After login, you should change the default iqn under Config/IET to your domain.
+
+If you have problems or questions, please open an issue!
