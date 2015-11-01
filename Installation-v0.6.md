@@ -24,7 +24,6 @@ sqlite3 /usr/share/phpietadmin/app/config.db < /usr/share/phpietadmin/install/da
 ```
 mkdir /var/backups/phpietadmin
 mkdir /var/log/phpietadmin
-chown -R www-data:www-data /usr/share/phpietadmin/app/config.db
 chown -R www-data:www-data /usr/share/phpietadmin/app
 chown -R www-data:www-data /usr/share/phpietadmin/public
 chown -R www-data:www-data /var/log/phpietadmin
