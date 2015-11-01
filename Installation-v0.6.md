@@ -53,5 +53,9 @@ sed -i '/ALL ALL/d' /etc/iet/initiators.allow
 service iscsitarget restart
 ```
 
-Go to http://your.server/phpietadmin and create a user
+## Generate auth code for first login
+```
+php /usr/share/phpietadmin/install/generateAuthCode.php
+```
 
+Go to http://your.server/phpietadmin and create a user
