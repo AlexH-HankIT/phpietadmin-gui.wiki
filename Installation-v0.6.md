@@ -60,3 +60,8 @@ php /usr/share/phpietadmin/install/generateAuthCode.php
 ```
 
 Go to http://your.server/phpietadmin and create a user
+
+## Delete auth file
+```
+rm /usr/share/phpietadmin/install/auth
+```
