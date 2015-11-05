@@ -34,6 +34,7 @@ chmod -R 770 /etc/iet
 
 ## Setup sudo
 ```
+Edit the phpietadmin sudoer file and delete the last empty line. Otherwise sudo will not work!
 cp /usr/share/phpietadmin/install/sudoer /etc/sudoers.d/phpietadmin
 ```
 Execute sudo and check if everything is working as expected!
