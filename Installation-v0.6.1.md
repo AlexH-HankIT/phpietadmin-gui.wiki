@@ -10,8 +10,8 @@ apt install iscsitarget iscsitarget-dkms apache2 libapache2-mod-php5 php5-sqlite
 ## Download phpietadmin
 ```
 wget https://github.com/HankIT/phpietadmin-gui/archive/v0.6.1.tar.gz
-tar -xvf v0.6.1tar.gz
-rm v0.6.1tar.gz
+tar -xvf v0.6.1.tar.gz
+rm v0.6.1.tar.gz
 mv phpietadmin-gui-0.6.1 /usr/share/phpietadmin
 ```
 
