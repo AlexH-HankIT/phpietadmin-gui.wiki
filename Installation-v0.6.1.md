@@ -42,7 +42,7 @@ Execute sudo and check if everything is working as expected!
 
 ## Setup apache
 ```
-cp /usr/share/phpietadmin/install/apache2 /etc/apache2/conf-available/phpietadmin.conf
+cp /usr/share/phpietadmin/install/apache /etc/apache2/conf-available/phpietadmin.conf
 a2enconf phpietadmin
 a2enmod rewrite
 service apache2 restart
