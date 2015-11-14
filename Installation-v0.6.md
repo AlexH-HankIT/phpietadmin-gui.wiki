@@ -4,7 +4,7 @@
 ```
 apt update
 apt full-upgrade
-apt install iscsitarget iscsitarget-dkms apache2 libapache2-mod-php5 php5-sqlite sqlite3 sudo wget
+apt install iscsitarget iscsitarget-dkms apache2 libapache2-mod-php5 php5-sqlite sqlite3 sudo wget lvm2
 ```
 
 ## Download phpietadmin
