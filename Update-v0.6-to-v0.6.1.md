@@ -14,7 +14,7 @@ mv phpietadmin-gui-0.6.1 /usr/share/phpietadmin
 ```
 ## Copy database from old installation
 ```
-cp /usr/share/phpietadmin_v0.6/app/config.db /usr/share/phpietadmin/config.db
+cp /usr/share/phpietadmin_v0.6/app/config.db /usr/share/phpietadmin/app/config.db
 ```
 
 ## Add logrotation
