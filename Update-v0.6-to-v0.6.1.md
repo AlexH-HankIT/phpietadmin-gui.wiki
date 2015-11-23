@@ -17,6 +17,12 @@ mv phpietadmin-gui-0.6.1 /usr/share/phpietadmin
 cp /usr/share/phpietadmin_v0.6/app/config.db /usr/share/phpietadmin/app/config.db
 ```
 
+## Set permissions
+```
+chown -R www-data:www-data /usr/share/phpietadmin/app
+chown -R www-data:www-data /usr/share/phpietadmin/public
+```
+
 ## Add logrotation
 ```
 cp /usr/share/phpietadmin/install/logrotate /etc/logrotate.d/phpietadmin
