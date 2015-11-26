@@ -1,4 +1,4 @@
-## Update v0.6 to v0.6.1 to Debian 8 "Jessie"
+## Update v0.6 to v0.6.1 on Debian 8 "Jessie"
 
 ## Rename old installation
 ```
